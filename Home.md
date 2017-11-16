@@ -5,3 +5,4 @@ structure of convolutional neural network
 -max pooling layer
 full connected layer
 -->out put
+https://github.com/rdcolema/tensorflow-image-classification/blob/master/cnn.ipynb
